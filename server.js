@@ -328,6 +328,14 @@ app.delete('/api/tasks/:id', requireAuth, async (req, res) => {
     }
 });
 
+// Get for test
+app.get('/api/info', (req, res) => {
+    res.json({
+        name: "example",
+        status: "OK"
+    })
+})
+
 // Error handling middleware
 app.use((err, req, res, next) => {
     console.error('Unhandled error:', err);
