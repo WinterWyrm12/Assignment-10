@@ -108,3 +108,6 @@ This API is ready to deploy to cloud platforms like Render. Make sure to:
 1. Set appropriate environment variables
 2. Use a secure JWT secret in production
 3. Consider database limitations with SQLite
+
+### RENDER URL
+https://assignment-10-4b4n.onrender.com
